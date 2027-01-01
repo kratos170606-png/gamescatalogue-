@@ -1,0 +1,25 @@
+{
+  "name": "MyGames",
+  "version": 1,
+  "packages": [
+    {
+      "titleId": "PPSA02429",
+      "title": "human fall flat",
+      "category": "game",
+      "posterUrl": "https://example.com/cricket26.jpg",
+      "description": "Region: EUR | FW 4.xx BackPort",
+      "downloadLinks": [
+        { "name": "Base Part 1", "url": "https://akirabox.to/dZxG5RqJ9mVj/file
+      ]
+    },
+    {
+      "titleId": "PPSA15174",
+      "title": "Monochrome Mobius DLC",
+      "version": "DLC",
+      "category": "dlc",
+      "posterUrl": "",
+      "description": "Region: USA",
+      "downloadLinks": []
+    }
+  ]
+}
